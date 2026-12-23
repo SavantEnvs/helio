@@ -1,0 +1,9 @@
+project: savantenvs/helio
+target: fuzz_url
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_url/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_url
+    libfuzzer: true
+    timeout: 5

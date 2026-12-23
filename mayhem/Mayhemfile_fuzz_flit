@@ -1,0 +1,9 @@
+project: savantenvs/helio
+target: fuzz_flit
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_flit/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_flit
+    libfuzzer: true
+    timeout: 5
